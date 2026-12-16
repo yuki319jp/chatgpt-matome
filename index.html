@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Your Year with ChatGPT — 2026 の年間振り返りプロンプト。">
+  <title>Your Year with ChatGPT — 2026 | Prompt</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="site-label" href="./" aria-label="ページの先頭へ">YEAR IN REVIEW <span>/</span> PROMPT</a>
+      <span class="edition">2026 EDITION</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">A personal reflection, in one prompt</p>
+          <h1 id="page-title">Your Year with<br>ChatGPT — 2026</h1>
+          <p class="description">一年の対話を、ひとつのストーリーに。プロンプトをコピーするか、ChatGPTで開いて振り返りを始めましょう。</p>
+
+          <div class="actions">
+            <button class="button button-primary" id="copy-button" type="button">プロンプトをコピー</button>
+            <a class="button button-secondary" id="chatgpt-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">
+              ChatGPTに送る
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11.5 3.5h5v5M16.3 3.7 9 11m5-2v5.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 4 14.5v-7A1.5 1.5 0 0 1 5.5 6H11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <p class="link-note">リンクにはプロンプト全文が含まれます。ログイン状態によって、入力欄へのセットまたは自動送信になります。</p>
+        </div>
+
+        <aside class="chapter-index" aria-label="プロンプトの構成">
+          <span class="index-number">12</span>
+          <span class="index-label">CHAPTERS</span>
+          <span class="index-rule" aria-hidden="true"></span>
+          <p>一年を振り返り、<br>次の一年を見つめる。</p>
+        </aside>
+      </section>
+
+      <section class="prompt-section" aria-label="プロンプト本文">
+        <details id="prompt-details">
+          <summary>
+            <span>プロンプト全文を確認</span>
+            <svg class="chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="preview-wrap">
+            <textarea id="prompt-preview" readonly aria-label="コピーされるプロンプト全文" spellcheck="false"></textarea>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>非公式の個人向けプロンプトです。OpenAIとの提携・承認を示すものではありません。</p>
+      <p>ChatGPTへのリンクは公開されている公式連携機能ではなく、動作が変更される場合があります。</p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
